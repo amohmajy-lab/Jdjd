@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#4a3a7c">
+<meta name="description" content="السيرة النبوية - المستوى الأول: ملخصات مبسطة ومخططات شجرية واختبارات">
+<title>السيرة النبوية - المستوى الأول</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--g:#4a3a7c;--s:#d9d1ee;--gold:#b8953f;--bg:#f7f5fb;--card:#fff;--tx:#1d1a2b;--ac:#27306b}
+@media(prefers-color-scheme:dark){:root{--bg:#14111f;--card:#1e1a2e;--tx:#eee;--ac:#c4b5f2}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Amiri,serif;font-size:19px;line-height:1.9}
+header{background:var(--g);color:#fff;text-align:center;padding:calc(12px + env(safe-area-inset-top,0px)) 12px 12px;border-bottom:4px solid var(--gold)}
+header a{color:#fff;text-decoration:none;font-size:25px;font-weight:700}
+main{max-width:680px;margin:auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--gold);border-radius:14px;padding:16px;margin:12px 0}
+h1{color:var(--ac);text-align:center;margin:8px 0;font-size:28px}
+h2{background:var(--s);color:#27306b;text-align:center;border-radius:6px;width:max-content;margin:24px auto 8px;padding:0 28px;font-size:23px}
+.small{font-size:16px;opacity:.75;text-align:center}
+button,.btn{font:inherit;display:block;width:100%;padding:10px;margin:8px 0;border-radius:10px;border:1px solid var(--gold);background:var(--card);color:var(--tx);cursor:pointer;text-align:center;text-decoration:none}
+.primary{background:var(--g);color:#fff}
+.row{display:flex;gap:8px}.row>*{flex:1}
+input{font:inherit;width:100%;padding:10px;border-radius:10px;border:1px solid var(--gold);background:var(--card);color:var(--tx)}
+.item{display:flex;gap:12px;align-items:center;color:inherit;text-decoration:none}
+.num{min-width:46px;height:46px;border-radius:12px;background:var(--g);color:#fff;display:grid;place-items:center}
+.ok{background:#1d7a42!important;color:#fff}.no{background:#a83232!important;color:#fff}
+.pts{margin:0;padding:0 22px}.pts li{margin:6px 0}
+.media{margin:12px 0;border-radius:12px;overflow:hidden}
+.media img,.media iframe{width:100%;display:block;border:0;border-radius:12px;aspect-ratio:16/9;object-fit:cover;background:#000}
+.media video{width:100%;display:block;border-radius:12px;max-height:80vh;object-fit:contain;background:#000}
+.ph{border:2px dashed var(--gold);border-radius:12px;padding:14px;text-align:center;font-size:16px;opacity:.85}
+/* ===== المخططات الشجرية ===== */
+.mapbox{background:#fffdfb;color:#4a2c2a;border:1px solid var(--gold);border-radius:14px;margin:12px 0;overflow:hidden;--ln:#5c3d34}
+.mapbox .mt{background:#f3ece4;color:#6b4a3f;text-align:center;font-weight:700;font-size:16px;padding:2px 8px;border-bottom:1px solid #e7dccf}
+.mtools{display:flex;gap:6px;justify-content:center;margin:8px 0}
+.mtools button{width:auto;display:inline-block;margin:0;padding:2px 16px;font-size:17px}
+.mscroll{overflow:auto;-webkit-overflow-scrolling:touch;direction:ltr;padding:10px 0}
+.mz{width:max-content;min-width:100%;margin:0 auto;padding:4px 12px 10px;zoom:var(--z,1);display:flex;justify-content:center}
+.tr,.tr ul{direction:ltr}
+.tr ul{display:flex;justify-content:center;padding:18px 0 0;margin:0;list-style:none;position:relative}
+.tr.top{padding:0;margin:0;list-style:none;display:flex;justify-content:center;position:relative}
+.tr li{position:relative;padding:18px 5px 0;display:flex;flex-direction:column;align-items:center;list-style:none}
+.tr.top>li{padding-top:18px}
+.tr li::before,.tr li::after{content:'';position:absolute;top:0;right:50%;width:50%;height:18px;border-top:1.5px solid var(--ln)}
+.tr li::after{right:auto;left:50%;border-left:1.5px solid var(--ln)}
+.tr li:only-child::before,.tr li:only-child::after{display:none}
+.tr li:only-child,.tr.top>li:only-child{padding-top:0}
+.tr li:first-child::before,.tr li:last-child::after{border:0 none}
+.tr li:last-child::before{border-right:1.5px solid var(--ln);border-radius:0 7px 0 0}
+.tr li:first-child::after{border-radius:7px 0 0 0}
+.tr li>ul::before{content:'';position:absolute;top:0;left:50%;border-left:1.5px solid var(--ln);height:18px}
+.bx{direction:rtl;display:flex;flex-direction:column;align-items:center;max-width:8.8em;min-width:2.6em;font-size:15.5px;line-height:1.75;color:#4a2c2a;font-weight:700;text-align:center}
+.pl{display:inline-block;padding:0 13px;border-radius:15px;line-height:1.7;margin:1px 0;font-weight:700}
+.p-r{background:#d1584f;color:#fff}.p-y{background:#f6d44a;color:#5a3b00}.p-p{background:#fbd3d6;color:#a33a3a}
+.p-m{background:#dff3ec;color:#2f4a40}.p-b{background:#d3e6fb;color:#1d4e89}.p-v{background:#e6dcfa;color:#4b2f8a}
+.p-o{background:#ffe1bd;color:#8a4a00}.p-g{background:#d6f0d3;color:#256029}.p-t{background:none;color:#a5483f;padding:0 4px}
+.mapbox.full{position:fixed;inset:0;z-index:60;border-radius:0;margin:0;overflow:auto;border:0}
+.mapbox.full .mscroll{min-height:70vh}
+.mclose{display:none;position:sticky;top:0;right:0;z-index:2;width:auto;margin:6px;padding:2px 14px;float:right}
+.mapbox.full .mclose{display:block}
+</style>
+</head>
+<body>
+<header><a href="#/">السيرة النبوية</a></header>
+<main id="app"></main>
+<script>
+/* ============ المحتوى (المستوى الأول) ============
+ كل فقرة: pts نقاط مبسطة، terms معاني، map مخطط شجري [نوع، شارة، نص، أبناء]
+ img: مصفوفة مسارات صور | vid: رابط يوتيوب (11 حرف) أو mp4  — imgIdea/vidIdea اقتراحات للمحتوى */
+const S=[
+{n:1,title:'النسب الشريف',
+ pts:['هو محمد بن عبد الله بن عبد المطلب بن هاشم بن عبد مناف بن قُصيّ، من قبيلة قريش.',
+ 'أمه آمنة بنت وهب الزهرية القرشية.',
+ 'النسب المتفق عليه يصل إلى عدنان، ثم ينتهي إلى إسماعيل بن إبراهيم عليهما السلام.',
+ 'آباؤه كرام سادة، وأمهات آبائه من أرفع القبائل شرفاً، وكل زواج في نسبه كان شرعياً على أصول العرب.'],
+ terms:[['قريش','أشرف قبائل العرب، وفيها المكانة والشرف'],['الحجابة','خدمة الكعبة وسدانتها'],['السقاية والرفادة','سقي الحجاج وإطعامهم'],['الندوة','مجلس الشورى في قريش']],
+ map:[{t:'نسب النبي ﷺ',r:[['r','النسب الشريف','محمد ﷺ',[
+  ['y','من الأب','عبد الله',[['m','','عبد المطلب\nشيخ قريش',[['m','','هاشم',[['m','','عبد مناف',[['m','','قُصيّ\nالحجابة والسقاية',[['t','','…',[['p','قريش','فِهر',[['t','','…',[['b','','عدنان',[['g','','إسماعيل\nبن إبراهيم ﷺ',[]]]]]]]]]]]]]]]]]]]],
+  ['p','من الأم','آمنة بنت وهب',[['m','','الزهرية القرشية',[]]]]]]]}],
+ imgIdea:'شجرة نسب مرسومة بأسلوب كرتوني تنتهي بالكعبة، بدون رسم وجه النبي ﷺ',
+ vidIdea:'فيديو قصير (60-90 ثانية) بالذكاء الاصطناعي: شجرة تنمو وتُضاء عليها الأسماء من إسماعيل إلى محمد ﷺ، بدون موسيقى',
+ img:[],vid:'videos/nasab.mp4',
+ quiz:[['ما اسم أم النبي ﷺ؟','آمنة بنت وهب',['فاطمة بنت عمرو','حليمة السعدية','أم أيمن']],
+  ['من جد النبي ﷺ المباشر؟','عبد المطلب',['هاشم','عبد مناف','أبو طالب']],
+  ['إلى أي نبي ينتهي نسب النبي ﷺ؟','إسماعيل عليه السلام',['إسحاق عليه السلام','نوح عليه السلام','موسى عليه السلام']],
+  ['إلى أي قبيلة ينتمي النبي ﷺ؟','قريش',['الأوس','خزاعة','هذيل']]]},
+{n:2,title:'زواج عبد الله بآمنة وحملها',
+ pts:['كان عبد الله من أحب أولاد عبد المطلب إليه.',
+ 'تزوج آمنة بنت وهب وعمره ثماني عشرة سنة، وكانت من أفضل نساء قريش نسباً.',
+ 'حملت آمنة بالنبي ﷺ بعد الزواج.',
+ 'سافر عبد الله في تجارة إلى الشام، وتوفي في المدينة وهو راجع بعد الحمل بشهرين، ودُفن عند أخواله بني عدي بن النجار.'],
+ terms:[['بنو عدي بن النجار','أخوال عبد المطلب في المدينة'],['اليتيم','من فقد أباه قبل البلوغ، وكان النبي ﷺ يتيماً قبل ولادته']],
+ map:[{t:'زواج عبد الله وحمل آمنة',r:[['r','الأب','عبد الله\nبن عبد المطلب',[
+  ['y','الزواج','آمنة بنت وهب',[['m','','عمره ١٨ سنة\nمن أفضل نساء قريش',[]]]],
+  ['p','الحمل','حملت بالنبي ﷺ',[]],
+  ['b','السفر','تجارة إلى الشام',[['v','الوفاة','في المدينة\nبعد الحمل بشهرين',[['m','','دُفن عند أخواله\nبني عدي بن النجار',[]]]]]]]]]}],
+ imgIdea:'قافلة تجارية تسير نحو الشام عند الغروب، ثم نخيل المدينة (بدون وجوه)',
+ vidIdea:'فيديو قصير بالذكاء الاصطناعي: قافلة في الصحراء ثم لقطة لنخيل المدينة، تعليق مكتوب بدل الموسيقى',
+ img:[],vid:'videos/zawaj.mp4',
+ quiz:[['كم كان عمر عبد الله عند زواجه؟','ثماني عشرة سنة',['عشرين سنة','خمسة عشر سنة','ثلاثين سنة']],
+  ['متى توفي عبد الله؟','بعد الحمل بشهرين',['قبل الزواج','بعد الولادة بسنة','بعد الحمل بعام']],
+  ['أين توفي ودُفن عبد الله؟','المدينة',['مكة','الشام','الطائف']],
+  ['من أين كان راجعاً عبد الله حين توفي؟','الشام',['اليمن','الحبشة','العراق']]]},
+{n:3,title:'المولد الشريف',
+ pts:['وُلد ﷺ صبيحة يوم الإثنين، التاسع من ربيع الأول، الموافق ٢٠ أبريل سنة ٥٧١م (بتحقيق محمود باشا الفلكي).',
+ 'كان ذلك في السنة الأولى من حادثة الفيل.',
+ 'ولادته في دار أبي طالب بشعب بني هاشم، وكانت القابلة الشفاء أم عبد الرحمن بن عوف.',
+ 'فرح جده عبد المطلب وسمّاه «محمداً»، وكان اسماً غير شائع عند العرب.',
+ 'حاضنته أم أيمن بركة الحبشية، وأول من أرضعه ثويبة أمة عمه أبي لهب.'],
+ terms:[['عام الفيل','العام الذي جاء فيه أبرهة بجيشه لهدم الكعبة فأهلكه الله'],['الشِّعب','الطريق بين جبلين، ويقصد به مكان سكن بني هاشم في مكة'],['القابلة','المرأة التي تُساعد الأم عند الولادة'],['الحاضنة','من تتولى رعاية الطفل في صغره']],
+ map:[{t:'ميلاد النبي ﷺ',r:[['r','المولد','محمد ﷺ',[
+  ['y','اليوم','صبيحة الإثنين\n٩ ربيع الأول',[]],
+  ['p','التاريخ','٢٠ أبريل ٥٧١م\nعام الفيل',[]],
+  ['b','المكان','دار أبي طالب\nبشعب بني هاشم',[]],
+  ['g','الاسم','محمد\nسمّاه جده',[]],
+  ['o','من حوله','',[['t','القابلة','الشفاء',[]],['t','الحاضنة','أم أيمن',[]],['t','أول مرضعة','ثويبة',[]]]]]]]}],
+ imgIdea:'فجر على مكة القديمة والكعبة، وضوء هادئ فوق شعب بني هاشم (بدون تصوير النبي ﷺ)',
+ vidIdea:'فيديو قصير بالذكاء الاصطناعي: فجر مكة، حركة بطيئة نحو الكعبة، نص مكتوب «وُلد ﷺ عام الفيل» بدون موسيقى',
+ img:[],vid:'',
+ quiz:[['في أي يوم وُلد النبي ﷺ؟','الإثنين',['الجمعة','الخميس','السبت']],
+  ['من سمّى النبي ﷺ محمداً؟','جده عبد المطلب',['أبوه عبد الله','عمه أبو طالب','أمه آمنة']],
+  ['من أول من أرضعه؟','ثويبة',['حليمة السعدية','أم أيمن','الشفاء']],
+  ['ما العام الذي وُلد فيه ﷺ؟','عام الفيل',['عام الحزن','عام الفتح','عام الوفود']]]},
+{n:4,title:'الرضاعة في بني سعد',
+ pts:['كانت العرب تلتمس المراضع لأولادهم في البادية، لأنه أنجب للولد وأقوى للذهن والعزيمة.',
+ 'جاءت نسوة من بني سعد بن بكر يطلبن الرضّع، فكان النبي ﷺ من نصيب حليمة بنت أبي ذؤيب السعدية.',
+ 'زوجها أبو كبشة، وكانت قريش تنسب النبي ﷺ إليه استهزاءً فتقول: «ابن أبي كبشة».',
+ 'نزلت البركات على بيتهم مدة وجوده عندهم، وكانت تزيد على أربع سنوات.'],
+ terms:[['البادية','الصحراء وأهلها، وهواؤها صافٍ ولغتها فصيحة'],['المراضع','النساء اللاتي يُرضعن أولاد غيرهن'],['بنو سعد بن بكر','قبيلة من هوازن في ضواحي مكة']],
+ map:[{t:'رضاعة النبي ﷺ',r:[['r','الرضاعة','عادة العرب',[
+  ['y','لماذا؟','البادية\nأنجب للولد',[]],
+  ['p','المرضعة','حليمة السعدية',[['m','','بنت أبي ذؤيب\nمن بني سعد',[]]]],
+  ['b','زوجها','أبو كبشة',[['t','','قريش تنسبه إليه\nاستهزاءً',[]]]],
+  ['g','النتيجة','البركات على البيت',[['m','','أكثر من\nأربع سنوات',[]]]]]]]}],
+ imgIdea:'خيام بني سعد في البادية وغنم ترعى عند الفجر وسماء صافية (بدون وجوه)',
+ vidIdea:'فيديو قصير بالذكاء الاصطناعي: بادية خضراء، غنم وخيام، لقطات بطيئة بدون موسيقى مع عنوان مكتوب',
+ img:[],vid:'',
+ quiz:[['لماذا كانت العرب ترسل أولادها إلى البادية؟','ليكونوا أنجب وأقوى',['للتجارة','للحرب','لتعلم القراءة']],
+  ['من مرضعة النبي ﷺ في البادية؟','حليمة السعدية',['ثويبة','أم أيمن','الشفاء']],
+  ['من أي قبيلة كانت حليمة؟','بنو سعد بن بكر',['بنو زهرة','بنو عدي','بنو هاشم']],
+  ['ماذا كانت قريش تقول استهزاءً؟','ابن أبي كبشة',['ابن أبي طالب','ابن أبي لهب','ابن أبي سفيان']]]}
+];
+const app=document.getElementById('app');
+let best={};try{best=JSON.parse(localStorage.getItem('seerah'))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem('seerah',JSON.stringify(best))}catch(e){}};
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const plain=s=>s.replace(/[ً-ْٰ]/g,'').replace(/[أإآ]/g,'ا');
+
+function home(){
+  const done=Object.values(best).filter(v=>v>=80).length;
+  app.innerHTML=`<h1>المستوى الأول</h1><p class="small">ملخصات مبسطة ومخططات شجرية واختبار لكل فقرة</p>
+  <div class="card" style="text-align:center">أتقنت ${done} من ${S.length} فقرات<progress max="${S.length}" value="${done}" style="width:100%"></progress></div>
+  <input id="s" placeholder="ابحث برقم الفقرة أو عنوانها"><div id="l"></div>`;
+  const l=document.getElementById('l');
+  const draw=q=>{l.innerHTML=S.filter(h=>!q||String(h.n)===q||plain(h.title).includes(plain(q))).map(h=>
+    `<a class="card item" href="#/s/${h.n}"><span class="num">${h.n}</span><span style="flex:1">${h.title}</span><span>${best[h.n]>=80?'✅':best[h.n]!=null?best[h.n]+'%':''}</span></a>`).join('')};
+  document.getElementById('s').oninput=e=>draw(e.target.value.trim());draw('');
+}
+function nav(n){return `<div class="row noprint">${n>1?`<a class="btn" href="#/s/${n-1}">→ السابق</a>`:''}<a class="btn" href="#/">الفهرس</a>${n<S.length?`<a class="btn" href="#/s/${n+1}">التالي ←</a>`:''}</div>`}
+
+function media(h){
+  const yt=/^[\w-]{11}$/.test(h.vid||'');
+  const v=!h.vid?`<div class="ph">🎬 فيديو قصير بدون موسيقى<br>${h.vidIdea}</div>`
+    :yt?`<iframe src="https://www.youtube-nocookie.com/embed/${h.vid}" allowfullscreen loading="lazy"></iframe>`
+    :`<video controls playsinline preload="metadata" src="${h.vid}"></video>`;
+  const im=h.img.length?h.img.map(u=>`<img src="${u}" alt="${h.title}" loading="lazy">`).join(''):`<div class="ph">🖼️ صورة توضيحية<br>${h.imgIdea}</div>`;
+  return `<h2>الصور والفيديو</h2><div class="media">${im}</div><div class="media">${v}</div>`;
+}
+function section(h){
+  app.innerHTML=`<h1>${h.n}. ${h.title}</h1>
+  <div class="card"><ol class="pts">${h.pts.map(x=>`<li>${x}</li>`).join('')}</ol></div>
+  <h2>المخطط الشجري</h2>${mapHTML(h)}
+  ${media(h)}
+  <h2>معاني الكلمات</h2><div class="card"><ol class="pts">${h.terms.map(w=>`<li><b>${w[0]}</b>: ${w[1]}</li>`).join('')}</ol></div>
+  <div class="noprint"><a class="btn primary" href="#/q/${h.n}">ابدأ الاختبار</a></div>${nav(h.n)}`;
+  initMap();
+}
+function quiz(h){
+  const Q=shuffle(h.quiz.map(([q,right,w])=>({q,right,opts:shuffle([right,...w])})));let i=0,score=0;
+  const show=()=>{
+    if(i===Q.length){const p=Math.round(score/Q.length*100);best[h.n]=Math.max(p,best[h.n]||0);save();
+      app.innerHTML=`<div class="card" style="text-align:center"><h1>${p>=80?'أحسنت! 🎉':'راجع الفقرة وحاول مرة أخرى'}</h1><p>نتيجتك: ${score} من ${Q.length} (${p}%)</p>
+      <button class="primary" id="again">أعد الاختبار</button><a class="btn" href="#/s/${h.n}">راجع الفقرة</a>
+      ${h.n<S.length?`<a class="btn primary" href="#/s/${h.n+1}">الفقرة التالية ←</a>`:'<p>وصلت إلى آخر فقرة في المستوى الأول، بارك الله فيك</p>'}<a class="btn" href="#/">الفهرس</a></div>`;
+      document.getElementById('again').onclick=()=>quiz(h);return}
+    const q=Q[i];
+    app.innerHTML=`<p class="small">اختبار ${h.title} — سؤال ${i+1} من ${Q.length}</p><div class="card">${q.q}</div><div id="o"></div><a class="btn" href="#/s/${h.n}">رجوع للفقرة</a>`;
+    const o=document.getElementById('o');
+    q.opts.forEach(v=>{const b=document.createElement('button');b.textContent=v;o.appendChild(b);
+      b.onclick=()=>{[...o.querySelectorAll('button')].forEach(x=>{x.disabled=true;if(x.textContent===q.right)x.className='ok'});
+        if(v===q.right)score++;else b.className='no';
+        const nx=document.createElement('button');nx.className='primary';nx.textContent='التالي';nx.onclick=()=>{i++;show()};o.appendChild(nx)}})
+  };show();
+}
+/* ===== المخططات الشجرية ===== */
+function nodeHTML(n){
+  const k=n[0],p=n[1],t=n[2],c=n[3];
+  const pill=p?`<span class="pl p-${k||'t'}">${p}</span>`:'';
+  const tx=t?`<span class="tx">${t.replace(/\n/g,'<br>')}</span>`:'';
+  return `<li><div class="bx">${pill}${tx}</div>${kidsHTML(c)}</li>`;
+}
+function kidsHTML(c){return c&&c.length?`<ul>${[...c].reverse().map(nodeHTML).join('')}</ul>`:''}
+function mapHTML(h){
+  return `<div class="mapbox" id="mapbox"><button class="mclose noprint" id="mclose">✕ إغلاق</button>
+  <div class="mtools noprint"><button id="mzo">➖</button><button id="mfit">ملاءمة</button><button id="mzi">➕</button><button id="mfs">⛶ ملء الشاشة</button></div>
+  ${h.map.map(s=>`${s.t?`<div class="mt">${s.t}</div>`:''}<div class="mscroll"><div class="mz"><ul class="tr top">${[...s.r].reverse().map(nodeHTML).join('')}</ul></div></div>`).join('')}</div>`;
+}
+function initMap(){
+  const box=document.getElementById('mapbox');if(!box)return;
+  let mul=1;
+  const apply=()=>{
+    const scs=[...box.querySelectorAll('.mscroll')];let maxw=1,cw=1e9;
+    scs.forEach(sc=>{const mz=sc.querySelector('.mz');mz.style.setProperty('--z',1);mz.style.minWidth='0';maxw=Math.max(maxw,mz.scrollWidth);cw=Math.min(cw,sc.clientWidth-8)});
+    const fit=Math.max(.62,Math.min(1,cw/maxw));
+    scs.forEach(sc=>{const mz=sc.querySelector('.mz');mz.style.minWidth='';mz.style.setProperty('--z',(fit*mul).toFixed(3));sc.scrollLeft=sc.scrollWidth});
+  };
+  document.getElementById('mzi').onclick=()=>{mul=Math.min(2.2,mul*1.2);apply()};
+  document.getElementById('mzo').onclick=()=>{mul=Math.max(.5,mul/1.2);apply()};
+  document.getElementById('mfit').onclick=()=>{mul=1;apply()};
+  document.getElementById('mfs').onclick=()=>{box.classList.add('full');document.body.style.overflow='hidden';mul=1.3;apply()};
+  document.getElementById('mclose').onclick=()=>{box.classList.remove('full');document.body.style.overflow='';mul=1;apply()};
+  requestAnimationFrame(apply);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(apply);
+}
+function route(){
+  document.body.style.overflow='';
+  const m=location.hash.match(/^#\/([sq])\/(\d+)$/),h=m&&S[m[2]-1];
+  if(!h)home();else m[1]==='s'?section(h):quiz(h);
+  scrollTo(0,0);
+}
+addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>
